@@ -4,7 +4,13 @@
 
 Final-year B.Tech student in Computer Science (AI & ML), with Honors in Cyber Security, at CHRIST University, Bengaluru.
 
-[Portfolio](https://ashiktomy.vercel.app) · [LinkedIn](https://linkedin.com/in/ashik-tomy) · [Résumé](https://ashiktomy.vercel.app/resume.pdf) · [Email](mailto:ashiktomy155@gmail.com)
+<p>
+<a href="https://ashiktomy.vercel.app"><img src="assets/links/portfolio.svg" height="44" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/ashik-tomy"><img src="assets/links/linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="https://github.com/ashikk155?tab=repositories"><img src="assets/links/github.svg" height="44" alt="GitHub"></a>
+<a href="https://ashiktomy.vercel.app/resume.pdf"><img src="assets/links/resume.svg" height="44" alt="Résumé"></a>
+<a href="mailto:ashiktomy155@gmail.com"><img src="assets/links/email.svg" height="44" alt="Email"></a>
+</p>
 
 ## Experience
 
@@ -31,8 +37,39 @@ A service booking platform with customer, provider and admin dashboards, and Raz
 
 ## Skills
 
-- **Languages:** Java, Python, C, SQL, JavaScript
-- **Backend:** Spring Boot, Hibernate, Django, Node.js, MySQL, MongoDB
-- **AI and ML:** PyTorch, Scikit-learn, Transformers, OpenCV, YOLO, FAISS
-- **Tools:** Docker, Linux, Jenkins, Jira
-- **Security:** Burp Suite, Wireshark, Nmap
+<table>
+<tr><td><b>Languages</b></td><td>
+<img src="assets/skills/java.svg" width="80" height="80" alt="Java">
+<img src="assets/skills/python.svg" width="80" height="80" alt="Python">
+<img src="assets/skills/c.svg" width="80" height="80" alt="C">
+<img src="assets/skills/sql.svg" width="80" height="80" alt="SQL">
+<img src="assets/skills/javascript.svg" width="80" height="80" alt="JavaScript">
+</td></tr>
+<tr><td><b>Backend</b></td><td>
+<img src="assets/skills/spring.svg" width="80" height="80" alt="Spring Boot">
+<img src="assets/skills/hibernate.svg" width="80" height="80" alt="Hibernate">
+<img src="assets/skills/django.svg" width="80" height="80" alt="Django">
+<img src="assets/skills/nodejs.svg" width="80" height="80" alt="Node.js">
+<img src="assets/skills/mysql.svg" width="80" height="80" alt="MySQL">
+<img src="assets/skills/mongodb.svg" width="80" height="80" alt="MongoDB">
+</td></tr>
+<tr><td><b>AI and ML</b></td><td>
+<img src="assets/skills/pytorch.svg" width="80" height="80" alt="PyTorch">
+<img src="assets/skills/scikitlearn.svg" width="80" height="80" alt="Scikit-learn">
+<img src="assets/skills/huggingface.svg" width="80" height="80" alt="Transformers">
+<img src="assets/skills/opencv.svg" width="80" height="80" alt="OpenCV">
+<img src="assets/skills/yolo.svg" width="80" height="80" alt="YOLO">
+<img src="assets/skills/faiss.svg" width="80" height="80" alt="FAISS">
+</td></tr>
+<tr><td><b>Tools</b></td><td>
+<img src="assets/skills/docker.svg" width="80" height="80" alt="Docker">
+<img src="assets/skills/linux.svg" width="80" height="80" alt="Linux">
+<img src="assets/skills/jenkins.svg" width="80" height="80" alt="Jenkins">
+<img src="assets/skills/jira.svg" width="80" height="80" alt="Jira">
+</td></tr>
+<tr><td><b>Security</b></td><td>
+<img src="assets/skills/burpsuite.svg" width="80" height="80" alt="Burp Suite">
+<img src="assets/skills/wireshark.svg" width="80" height="80" alt="Wireshark">
+<img src="assets/skills/nmap.svg" width="80" height="80" alt="Nmap">
+</td></tr>
+</table>
