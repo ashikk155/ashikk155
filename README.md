@@ -1,4 +1,4 @@
-# Ashik Tomy
+<a href="https://ashiktomy.vercel.app"><img src="assets/banner.svg" width="100%" alt="Ashik Tomy. Backend systems, computer vision and security tools for AI."></a>
 
 **Software developer working on backend systems, computer vision and security for AI.**
 
@@ -18,6 +18,8 @@ Responsive web applications and MySQL-based features for the company's ERP syste
 A service booking platform with customer, provider and admin dashboards, and Razorpay payments.
 
 ## Selected projects
+
+<a href="https://ashiktomy.vercel.app/projects/apds"><img src="assets/prompt-gate.svg" width="100%" alt="Illustration of the prompt detector: safe prompts reach the language model, attacks are blocked."></a>
 
 | Project | What it does | Built with |
 | :-- | :-- | :-- |
