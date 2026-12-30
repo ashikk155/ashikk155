@@ -1,4 +1,7 @@
-### Hi, I'm Ashik 👋
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+<img src="assets/header-light.svg" width="100%" alt="Ashik Tomy, backend developer working on AI security">
+</picture>
 
 I build backends in Java and Python, and tools that stop attacks on language models.<br>
 Final-year computer science student in Bengaluru. Interned at HealthEdge, Genrobotics and Soften Technologies.
