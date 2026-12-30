@@ -17,10 +17,53 @@ I build backend systems, computer vision and security tools for AI. I'm in the f
 - **Genrobotics**, Software Development Intern (2026). Responsive web applications and MySQL-based features for the company's ERP system.
 - **Soften Technologies**, Web Developer Intern (2025). A service booking platform with customer, provider and admin dashboards, and Razorpay payments.
 
-## Tools I work with
+## Skills
 
-**Languages:** Java, Python, C, SQL, JavaScript  
-**Backend:** Spring Boot, Hibernate, Django, Node.js, MySQL, MongoDB  
-**AI and ML:** PyTorch, scikit-learn, Transformers, OpenCV, YOLO, FAISS  
-**Security:** Burp Suite, Wireshark, Nmap  
-**Also:** Docker, Linux, Jenkins, Jira
+**Languages**
+
+<p>
+<img src="assets/skills/java.svg" width="68" height="68" alt="Java">
+<img src="assets/skills/python.svg" width="68" height="68" alt="Python">
+<img src="assets/skills/c.svg" width="68" height="68" alt="C">
+<img src="assets/skills/sql.svg" width="68" height="68" alt="SQL">
+<img src="assets/skills/javascript.svg" width="68" height="68" alt="JavaScript">
+</p>
+
+**Backend**
+
+<p>
+<img src="assets/skills/spring.svg" width="68" height="68" alt="Spring Boot">
+<img src="assets/skills/hibernate.svg" width="68" height="68" alt="Hibernate">
+<img src="assets/skills/django.svg" width="68" height="68" alt="Django">
+<img src="assets/skills/nodejs.svg" width="68" height="68" alt="Node.js">
+<img src="assets/skills/mysql.svg" width="68" height="68" alt="MySQL">
+<img src="assets/skills/mongodb.svg" width="68" height="68" alt="MongoDB">
+</p>
+
+**AI and ML**
+
+<p>
+<img src="assets/skills/pytorch.svg" width="68" height="68" alt="PyTorch">
+<img src="assets/skills/scikitlearn.svg" width="68" height="68" alt="Scikit-learn">
+<img src="assets/skills/huggingface.svg" width="68" height="68" alt="Transformers">
+<img src="assets/skills/opencv.svg" width="68" height="68" alt="OpenCV">
+<img src="assets/skills/yolo.svg" width="68" height="68" alt="YOLO">
+<img src="assets/skills/faiss.svg" width="68" height="68" alt="FAISS">
+</p>
+
+**Tools**
+
+<p>
+<img src="assets/skills/docker.svg" width="68" height="68" alt="Docker">
+<img src="assets/skills/linux.svg" width="68" height="68" alt="Linux">
+<img src="assets/skills/jenkins.svg" width="68" height="68" alt="Jenkins">
+<img src="assets/skills/jira.svg" width="68" height="68" alt="Jira">
+</p>
+
+**Security**
+
+<p>
+<img src="assets/skills/burpsuite.svg" width="68" height="68" alt="Burp Suite">
+<img src="assets/skills/wireshark.svg" width="68" height="68" alt="Wireshark">
+<img src="assets/skills/nmap.svg" width="68" height="68" alt="Nmap">
+</p>
